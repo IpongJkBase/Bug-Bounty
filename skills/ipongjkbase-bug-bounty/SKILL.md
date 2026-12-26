@@ -324,11 +324,11 @@ Then score it honestly:
 - **Realistic payout** — the tier it will actually land in, not the headline
   Critical number. A Medium bug in a "$100k program" pays Medium money.
 - **Verdict** — one of:
-  - **Dapat kandidat bug** (got a bug candidate) — gate passed, send it.
-  - **Belum terbukti** (not yet proven) — interesting, missing proof; hold.
-  - **Tidak ada bug** (no bug) — clean or excluded; record and move on.
+  - **Candidate found** — gate passed, send it.
+  - **Unproven** — interesting, missing proof; hold.
+  - **No bug** — clean or excluded; record and move on.
 
-Never send Belum terbukti as if it were proven. Speculative reports burn
+Never send an Unproven candidate as if it were proven. Speculative reports burn
 reputation and, on some programs, your eligibility.
 
 ## 7. Writing the PoC
@@ -404,14 +404,14 @@ Hunt in batches, send in waves:
 7. **Recap format** for every batch, honest counts:
 
 ```text
-Dapat kandidat bug
-1. <Target> — confidence X%, reward <range>. Terkirim ke <route>.
+Candidate found
+1. <Target> — confidence X%, reward <range>. Sent via <route>.
 
-Belum terbukti
-2. <Target> — confidence X%, ditahan: <missing proof>.
+Unproven
+2. <Target> — confidence X%, held: <missing proof>.
 
-Tidak ada bug
-3. <Target> — bersih X%, payout $0, tidak dikirim.
+No bug
+3. <Target> — clean X%, payout $0, not sent.
 ```
 
 ## 10. Platform notes

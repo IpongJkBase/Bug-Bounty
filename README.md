@@ -27,7 +27,7 @@ One skill covers the whole hunt:
 - **PoC writing** — local/fork only, minimal, with a control case
 - **Report writing** — triage-friendly structure, style rules
 - **Submission waves** — queue, dedupe, pre-send check, follow-up, and the
-  honest recap format: *Dapat kandidat bug / Belum terbukti / Tidak ada bug*
+  honest recap format: *Candidate found / Unproven / No bug*
 
 ## Install
 
@@ -54,7 +54,7 @@ The skill itself is a single self-contained file:
 - "Hunt this program: <link>. Run the gate first, then review in-scope code."
 - "Validate this candidate finding — code evidence and a local PoC, both."
 - "Write the report for this proven bug and queue it for the next wave."
-- "Recap this batch: dapat kandidat bug / belum terbukti / tidak ada bug."
+- "Recap this batch: Candidate found / Unproven / No bug."
 
 ## Core rule
 
