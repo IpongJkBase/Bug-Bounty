@@ -98,6 +98,7 @@ Then just say:
 | 📝 `report-writing` | Human, short, copyable, PoC included |
 | 📨 `submission-waves` | Queue, dedupe, pre-send check, follow-up |
 | ✅ `honest-recap` | *Candidate found / Unproven / No bug* |
+| 🧠 `hexbrain` | Disclosed-report research — 15,000+ HackerOne write-ups, playbooks, bypasses, duplicate checks via [HexBrain](https://hexbrainai.com) |
 
 **Core rules baked in:** free submission only · credit-only skipped · Medium–High focus · intensive recheck before submit ·
 no live/mainnet exploitation.
