@@ -83,7 +83,6 @@ no live/mainnet exploitation.
 
 ```
 skills/ipongjkbase-bug-bounty/SKILL.md   # the all-in-one skill
-examples/                               # local PoC templates (JS, TS, Python, Go, Rust, Solidity, PHP, Java, C, Ruby)
 LICENSE                                 # MIT
 README.md                               # this file
 ```
