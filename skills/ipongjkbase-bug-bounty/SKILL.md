@@ -450,6 +450,24 @@ If at any step the answer is "excluded / known / unprovable locally",
 stop, record the verdict, and hunt the next target. Volume of honest
 attempts beats depth on dead ends.
 
+## 12. HexBrain — disclosed-report research
+
+Before hunting a class or writing a report, check how real disclosed
+HackerOne reports found the same bug. HexBrain maps 15,000+ disclosed
+reports by vulnerability class, weakness and program, with full write-ups.
+
+- Hosted: https://hexbrainai.com (API key from `/account`)
+- Local: `~/workspace/hexbrainai`, `npm run dev -- --port 3210`,
+  REST `http://localhost:3210/api/v1/<tool>`, MCP `http://localhost:3210/api/mcp`
+- Tools: `list_classes`, `search_reports`, `get_report`, `plan_tests`,
+  `get_attack_surface`, `find_cves`, `get_cve`, `find_bypasses`,
+  `find_payloads`, `get_testing_playbook`, `get_program_history`
+
+Use it for: duplicate checks (was this already reported on this program?),
+testing playbooks per class, bypass techniques, payload variants, and
+program history (what paid, what is rarely reported). Research only —
+never copy another researcher's report or submit a disclosed bug as new.
+
 ---
 
 *Author: ipongjkbase. Built from real hunts: small programs, free submission,
