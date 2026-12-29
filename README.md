@@ -91,6 +91,7 @@ Then just say:
 | 🚦 `eligibility-gate` | Before hunting — free submission, live program, in-scope assets, exclusions, AI-agent rules |
 | 📜 `scope-reading` | Policy — severity table, PoC rules, disclosure, rate limits, duplicate risk |
 | 🧭 `recon` | Starting a target — headers, CORS, `.env`/`.git` vs random fallback, `security.txt`, public bundles |
+| 🧠 `hexbrain` | Disclosed-report research — 15,000+ HackerOne write-ups, playbooks, bypasses, duplicate checks via [HexBrain](https://hexbrainai.com) |
 | 🐛 `vuln-classes` | ATO, OAuth/JWT, XSS, SSRF, SSTI, SQLi, IDOR, RCE, deserialization, upload, race, GraphQL, smart contracts, LLM/AI, WordPress, SDKs |
 | 🔗 `bug-chaining` | A Low/Medium could chain to High/Critical |
 | 🧪 `evidence-gate` | Code evidence `file:line` **AND** local PoC — both, never code only |
@@ -98,7 +99,6 @@ Then just say:
 | 📝 `report-writing` | Human, short, copyable, PoC included |
 | 📨 `submission-waves` | Queue, dedupe, pre-send check, follow-up |
 | ✅ `honest-recap` | *Candidate found / Unproven / No bug* |
-| 🧠 `hexbrain` | Disclosed-report research — 15,000+ HackerOne write-ups, playbooks, bypasses, duplicate checks via [HexBrain](https://hexbrainai.com) |
 
 **Core rules baked in:** free submission only · credit-only skipped · Medium–High focus · intensive recheck before submit ·
 no live/mainnet exploitation.
