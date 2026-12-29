@@ -1,7 +1,7 @@
 ---
 name: ipongjkbase-bug-bounty
-description: Complete all-in-one bug bounty hunting skill by ipongjkbase — program discovery, eligibility and cost gate, scope and policy reading, recon checks, every major vulnerability class checklist, code-evidence plus local PoC validation gate, report writing, submission waves, and platform notes. Use when hunting bugs for reward, validating a candidate finding, writing a PoC, or preparing a bug bounty report.
-version: 1.0.0
+description: Complete all-in-one bug bounty hunting skill by ipongjkbase — program discovery, eligibility and cost gate, scope and policy reading, recon checks, every major vulnerability class checklist, code-evidence plus local PoC validation gate, report writing, submission waves, platform notes, and HexBrain disclosed-report research. Use when hunting bugs for reward, validating a candidate finding, writing a PoC, or preparing a bug bounty report.
+version: 1.1.0
 author: ipongjkbase
 license: MIT
 ---

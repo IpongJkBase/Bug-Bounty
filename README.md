@@ -9,7 +9,7 @@
 No wasted reports. No code-only claims. No fake "done".
 
 ![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
-![Version](https://img.shields.io/badge/version-1.0.0-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.1.0-blue?style=for-the-badge)
 ![Submission](https://img.shields.io/badge/submission-FREE%20only-brightgreen?style=for-the-badge)
 
 </div>
