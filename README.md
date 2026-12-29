@@ -70,24 +70,6 @@ no live/mainnet exploitation.
 
 ---
 
-## 🧑‍💻 Languages & stacks covered
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
-
-Web apps · APIs · GraphQL · WebSocket · WordPress plugins · mobile SDKs ·
-smart contracts · LLM/AI agents · CI/CD
-
----
-
 ## 💬 Example prompts
 
 - "Hunt this program: `<link>`. Run the gate first, then review in-scope code."
@@ -101,6 +83,7 @@ smart contracts · LLM/AI agents · CI/CD
 
 ```
 skills/ipongjkbase-bug-bounty/SKILL.md   # the all-in-one skill
+examples/                               # local PoC templates (JS, TS, Python, Go, Rust, Solidity, PHP, Java, C, Ruby)
 LICENSE                                 # MIT
 README.md                               # this file
 ```
