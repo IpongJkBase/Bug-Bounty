@@ -18,14 +18,48 @@ No wasted reports. No code-only claims. No fake "done".
 
 ## ⚡ Quick start (1 minute)
 
+### 1. Clone
+
 ```bash
 git clone https://github.com/IpongJkBase/Bug-Bounty.git
+```
+
+### 2. Copy the skill into your agent
+
+**Hermes Agent**
+
+```bash
+cp -r Bug-Bounty/skills/ipongjkbase-bug-bounty ~/.hermes/skills/
+```
+
+**Claude Code**
+
+```bash
+cp -r Bug-Bounty/skills/ipongjkbase-bug-bounty ~/.claude/skills/
+```
+
+**Any other agent** — copy it into that agent's skills folder:
+
+```bash
 cp -r Bug-Bounty/skills/ipongjkbase-bug-bounty <your-skills-dir>/
 ```
 
-Restart your agent. Done. Then just say:
+**No clone?** Download just the one skill file:
+
+```bash
+mkdir -p <your-skills-dir>/ipongjkbase-bug-bounty
+curl -o <your-skills-dir>/ipongjkbase-bug-bounty/SKILL.md \
+  https://raw.githubusercontent.com/IpongJkBase/Bug-Bounty/main/skills/ipongjkbase-bug-bounty/SKILL.md
+```
+
+### 3. Restart your agent
+
+Restart the session (or reload skills) so the new skill is picked up. Done.
+Then just say:
 
 > **"Hunt this program: `<link>`. Run the gate first."**
+
+**Remove it:** delete the `ipongjkbase-bug-bounty` folder from your skills dir.
 
 ---
 
