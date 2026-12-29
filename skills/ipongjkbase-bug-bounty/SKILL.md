@@ -468,6 +468,23 @@ testing playbooks per class, bypass techniques, payload variants, and
 program history (what paid, what is rarely reported). Research only —
 never copy another researcher's report or submit a disclosed bug as new.
 
+## 13. Writeup techniques to check (2026-12-29 batch)
+
+From disclosed writeups — add these to every hunt checklist:
+
+- **Unauthenticated MCP servers** — agent tool endpoints reachable without auth.
+- **SSRF in cloud apps** — prove reach to internal/metadata services safely, local proof first.
+- **RAG poisoning + SSRF chaining** — poisoned retrieval content driving agent requests.
+- **Broken auth with simple fuzzing** — Burp Intruder-style auth endpoint abuse.
+- **Event-driven DOM XSS** — jQuery `$()`, `hashchange`, iframe triggers.
+- **Auth state transitions** — session and OTP lifecycle flaws (reuse, skip, race).
+- **Secrets shipped in mobile apps** — a key in a million phones is public.
+- **Salesforce GraphQL guest access** — anonymous file access via guest-user permission gaps.
+- **Document-driven cloud abuse** — one document creating/deleting cloud data.
+
+Source batch: @bountywriteups 2026-12-29 (9 writeups, Medium/SystemWeakness).
+Research only; prove locally, never copy a disclosed bug as new.
+
 ---
 
 *Author: ipongjkbase. Built from real hunts: small programs, free submission,
