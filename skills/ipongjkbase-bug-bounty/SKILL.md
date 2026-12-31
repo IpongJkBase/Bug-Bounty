@@ -1,7 +1,7 @@
 ---
 name: ipongjkbase-bug-bounty
 description: Complete all-in-one bug bounty hunting skill by ipongjkbase — program discovery, eligibility and cost gate, scope and policy reading, recon checks, every major vulnerability class checklist, code-evidence plus local PoC validation gate, report writing, submission waves, platform notes, and HexBrain disclosed-report research. Use when hunting bugs for reward, validating a candidate finding, writing a PoC, or preparing a bug bounty report.
-version: 1.1.0
+version: 1.2.0
 author: ipongjkbase
 license: MIT
 ---
@@ -490,3 +490,27 @@ Research only; prove locally, never copy a disclosed bug as new.
 *Author: ipongjkbase. Built from real hunts: small programs, free submission,
 code evidence + PoC both, honest recaps. Use it only on systems you are
 authorized to test.*
+
+## 14. Additions in v1.2.0 (eight companion skills)
+
+Eight focused skills joined the local library (3,822 custom skills
+total): `scope-analysis`, `program-selection`, `duplicate-triage`,
+`dupcheck`, `origin-ip-discovery`, `ssl-pinning-bypass`,
+`deep-link-and-ipc-abuse`, `chain-hunter`. In brief:
+
+- **Scope analysis:** build an in-scope / out-of-scope / excluded-class
+  table from the program page before recon; check every asset against
+  it first.
+- **Program selection:** score payout history, response time, scope
+  size, and competition before committing hours; walk away early from
+  picked-clean programs.
+- **Duplicate check:** before drafting a report, search public
+  disclosures, platform hacktivity, and your local findings; verdict:
+  likely unique, possible duplicate, or high duplicate risk.
+- **Origin IP:** passive signals only (favicon hash, DNS history,
+  certificate SANs); test an origin only if scope covers it.
+- **Mobile:** inspect pinning in a lab build you control; treat deep
+  links, URL schemes, intents, and exported components as an entry
+  surface and check unauthenticated actions and parameter validation.
+- **Chaining:** pair weak bugs so one supplies what the other lacks,
+  prove the full chain end to end, report the final impact honestly.

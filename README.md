@@ -9,7 +9,7 @@
 No wasted reports. No code-only claims. No fake "done".
 
 ![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
-![Version](https://img.shields.io/badge/version-1.1.0-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.2.0-blue?style=for-the-badge)
 ![Submission](https://img.shields.io/badge/submission-FREE%20only-brightgreen?style=for-the-badge)
 
 </div>
@@ -98,6 +98,7 @@ Then just say:
 | 📊 `confidence-scoring` | Confidence %, realistic payout, rejection risk |
 | 📝 `report-writing` | Human, short, copyable, PoC included |
 | 📨 `submission-waves` | Queue, dedupe, pre-send check, follow-up |
+| 🧩 `companion-skills` | v1.2.0 additions — scope-analysis, program-selection, duplicate-triage, dupcheck, origin-ip-discovery, ssl-pinning-bypass, deep-link-and-ipc-abuse, chain-hunter (library now 3,822 custom skills) |
 | ✅ `honest-recap` | *Candidate found / Unproven / No bug* |
 
 **Core rules baked in:** free submission only · credit-only skipped · Medium–High focus · intensive recheck before submit ·
